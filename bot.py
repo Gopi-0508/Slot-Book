@@ -15,9 +15,9 @@ from telegram.ext import (
 )
 
 
-BOT_TOKEN  = os.getenv("BOT_TOKEN",  "8617160728:AAECscUTSIQsbslNBFT7CRldJyzI0x1KTvM")
-USERNAME   = os.getenv("USERNAME",   "25013161")
-PASSWORD   = os.getenv("PASSWORD",   "jhgp9286")
+BOT_TOKEN  = os.getenv("BOT_TOKEN",  "Your Telegram Bot Token")
+USERNAME   = os.getenv("USERNAME",   "USERNAME")
+PASSWORD   = os.getenv("PASSWORD",   "PASSWORD")
 POLL_SECONDS = int(os.getenv("POLL_SECONDS", "20"))
 BOOKED_SCREENSHOT_DIR = Path(
     os.getenv(
